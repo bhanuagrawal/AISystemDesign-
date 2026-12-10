@@ -5,3 +5,10 @@ __pycache__/
 *.key
 *.pem
 .cache/
+experiments/outputs/
+experiments/models/
+.venv/
+.ipynb_checkpoints/
+*.safetensors
+*.gguf
+*.bin
