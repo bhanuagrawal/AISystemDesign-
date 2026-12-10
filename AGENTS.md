@@ -6,6 +6,9 @@
 Goal: document how real companies build LLM / agent systems (architecture, databases,
 how agents and tools are exposed, models, evals, guardrails) using ONLY public sources.
 
+## Start here
+Read `docs/next-steps.md` first: it says where the work stands and what to do next.
+
 ## Layout
 - `research/backlog.md`      – use cases and open questions to investigate
 - `research/topics/<slug>.md` – one finished write-up per topic (use the template)
@@ -13,6 +16,8 @@ how agents and tools are exposed, models, evals, guardrails) using ONLY public s
 - `research/sources/index.md` – running log of every source read (URL, date, reliability)
 - `tools/research.py`        – tool-neutral search CLI (works from any agent or a plain shell)
 - `experiments/`             – Colab / GPU notebooks (see experiments/README.md)
+- `docs/next-steps.md`       – progress + roadmap (update when a step is done)
+- `docs/chatbot-memory-explained.md` – beginner explainer (UNVERIFIED until researched)
 - `docs/mac-setup.md`        – local setup + switching AI tools
 - `scripts/setup-mac.sh`     – one-command local setup
 - `.claude/agents/researcher.md`, `.claude/commands/research.md` – Claude Code wrappers around the procedure below
