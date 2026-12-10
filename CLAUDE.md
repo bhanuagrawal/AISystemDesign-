@@ -20,7 +20,7 @@ how agents and tools are exposed, models, evals, guardrails) using ONLY public s
 
 ## Tooling
 - `tools/research.py` – a small stdlib-only research CLI (Tavily search + r.jina.ai page fetch,
-  7-day cache, zero LLM calls). Needs `TAVILY_API_KEY` in the environment; otherwise use WebSearch/WebFetch.
+  7-day cache, zero LLM calls). Sends the key as a Bearer header. In the cloud session the proxy injects the real key, so run it with a placeholder: `TAVILY_API_KEY=proxy-injected python3 tools/research.py ...`. Locally, export your real key. If neither works, use WebSearch/WebFetch.
   Budgets: quick ~3 / standard ~10 / deep ~20 credits. Output goes to `research/runs/` (gitignored).
 
 ## PUBLIC REPO – hard rules

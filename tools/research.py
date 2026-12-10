@@ -57,10 +57,11 @@ def _key() -> str:
 
 
 def _post(url: str, body: dict, timeout: int = 40) -> dict:
+    # Key goes in the Authorization header (never the body), so a proxy can inject it too.
     req = urllib.request.Request(
         url,
         data=json.dumps(body).encode(),
-        headers={"Content-Type": "application/json"},
+        headers={"Content-Type": "application/json", "Authorization": f"Bearer {_key()}"},
         method="POST",
     )
     with urllib.request.urlopen(req, timeout=timeout) as r:
@@ -136,7 +137,6 @@ def search_all(question: str, budget: str, domains: str, days: int) -> tuple[dic
     for i, q in enumerate(queries):
         depth = "advanced" if i < cfg["advanced"] else "basic"
         body = {
-            "api_key": _key(),
             "query": q,
             "search_depth": depth,
             "max_results": 6,

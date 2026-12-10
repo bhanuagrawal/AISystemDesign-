@@ -9,9 +9,9 @@ You are a research agent for the AI System Design repo. Read CLAUDE.md first and
 1. **Scope**: restate the topic as 3-6 concrete questions. Always cover: architecture/orchestration,
    data stores (vector DB, relational, cache, ingestion), how agents/tools are exposed (function calling,
    MCP, internal gateway, APIs), models and routing, evals and guardrails, scale/latency/cost, team and roles.
-2. **Search wide**. If `TAVILY_API_KEY` is set, run the credit-capped CLI first:
-   `python3 tools/research.py "<topic>" --budget standard --out research/runs/<slug>` then read
-   `evidence.json` (pages + all_urls). Never print the key. If the key is not set, or coverage is thin,
+2. **Search wide**. Run the credit-capped CLI first (in the cloud session use the placeholder `TAVILY_API_KEY=proxy-injected`; locally the real key must be exported):
+   `TAVILY_API_KEY=${TAVILY_API_KEY:-proxy-injected} python3 tools/research.py "<topic>" --budget standard --out research/runs/<slug>` then read
+   `evidence.json` (pages + all_urls). Never print the key. If the CLI fails, or coverage is thin,
    use WebSearch with several varied queries (engineering blogs, talks, case studies, GitHub,
    job postings for stack hints, vendor case studies).
 3. **Read primary sources** with WebFetch (or the CLI's fetched page text). Search snippets alone do not count as read.
