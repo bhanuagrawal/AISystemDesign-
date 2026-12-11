@@ -19,6 +19,7 @@ Read `docs/next-steps.md` first: it says where the work stands and what to do ne
 - `experiments/`             – Colab / GPU notebooks (see experiments/README.md)
 - `docs/next-steps.md`       – progress + roadmap (update when a step is done)
 - `docs/chatbot-memory-explained.md` – beginner explainer (UNVERIFIED until researched)
+- `docs/interview-prep-map.md` – categories, recurring question types, study plan
 - `docs/mac-setup.md`        – local setup + switching AI tools
 - `scripts/setup-mac.sh`     – one-command local setup
 - `.claude/agents/researcher.md`, `.claude/commands/research.md` – Claude Code wrappers around the procedure below

@@ -32,8 +32,11 @@ interviews-ai-integration.md.
 - [x] Beginner explainer: chatbot memory, sessions, single vs multi agent. UNVERIFIED (general knowledge).
       -> docs/chatbot-memory-explained.md
 - [x] Local setup, tool-neutral instructions, Colab starter notebook. -> docs/mac-setup.md, experiments/
+- [x] Interview research for 3 company categories (low-medium confidence, mostly third-party sources).
+      -> research/topics/interviews-*.md, summary and study plan in docs/interview-prep-map.md
 
 ## Next, in order
+0. Read docs/interview-prep-map.md. Pick the target company category, region and seniority, then adjust the order below.
 1. **Verify the memory explainer** (highest value). Run the research procedure on "chatbot memory architecture":
    - ChatGPT and Claude memory features (official docs/help pages)
    - LangGraph checkpointers and store (short-term vs long-term memory model)
