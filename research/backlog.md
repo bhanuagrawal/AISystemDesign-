@@ -21,3 +21,11 @@
 - [ ] Consulting and IT services AI practice interviews (Accenture, Deloitte, Infosys, TCS, Wipro): no sources found yet
 - [ ] Real examples of LLM gateway and eval-pipeline design questions
 - [ ] Reddit and Blind threads (not read)
+
+## IT services (phase 1)
+- [x] Hiring process, AI interview questions, AI roles: first pass (research/topics/it-services-*.md)
+- [ ] AmbitionBox, GeeksforGeeks, r/developersIndia for TCS, Wipro, Infosys, HCLTech AI interviews
+- [ ] Tech Mahindra and LTIMindtree interview content (almost nothing found)
+- [ ] Lateral hiring reports for TCS, Cognizant, HCLTech, Tech Mahindra
+- [ ] Official TCS NQT and Infosys pages (fetch failed; read in a browser)
+- [ ] Full job descriptions for Infosys, Wipro, HCLTech, Cognizant

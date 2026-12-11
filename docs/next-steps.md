@@ -40,8 +40,13 @@ interviews-ai-integration.md.
 - [x] Local setup, tool-neutral instructions, Colab starter notebook. -> docs/mac-setup.md, experiments/
 - [x] Interview research for 3 company categories (low-medium confidence, mostly third-party sources).
       -> research/topics/interviews-*.md, summary and study plan in docs/interview-prep-map.md
+- [x] Phase 1 research: Indian IT services hiring process, AI interview questions, AI roles (low to medium confidence;
+      many official pages were unreadable). -> research/topics/it-services-*.md
 
 ## Next, in order
+Phase 1 prep (IT services): build ONE small RAG project end to end (Colab), because project walkthrough, RAG and
+Python are the most reported interview topics. Practise the 15-question bank in research/topics/it-services-ai-interview-questions.md
+and the "what I would build for a client" script in it-services-ai-roles.md.
 0. Read docs/interview-prep-map.md. Phase 1 = IT services (category C, simpler loops). Seniority (fresher vs lateral) is still to be confirmed.
 1. **Verify the memory explainer** (highest value). Run the research procedure on "chatbot memory architecture":
    - ChatGPT and Claude memory features (official docs/help pages)
