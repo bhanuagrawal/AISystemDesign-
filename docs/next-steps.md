@@ -11,6 +11,12 @@ How: learn how real companies build LLM / agent systems end to end (architecture
 agents and tools are exposed, memory, evals) from public sources only, and run small hands-on
 experiments (Colab / GPU) to see the ideas working. Every study item should map back to an interview skill.
 
+### Phase 1 target (set after the first interview research)
+Start with employers whose interviews are simpler and have fewer rounds: Indian IT services companies
+(TCS, Wipro, Infosys, HCLTech, Tech Mahindra, Cognizant, Capgemini, Accenture, LTIMindtree).
+Stronger interviews at AI-native and big tech companies come later (phase 2). Research for phase 1:
+research/topics/it-services-hiring-process.md, it-services-ai-interview-questions.md, it-services-ai-roles.md.
+
 ### Company categories used for interview research
 1. **AI-native companies**: frontier labs and AI-first startups.
 2. **Big tech and large product companies** adding AI to products and platforms.
@@ -36,7 +42,7 @@ interviews-ai-integration.md.
       -> research/topics/interviews-*.md, summary and study plan in docs/interview-prep-map.md
 
 ## Next, in order
-0. Read docs/interview-prep-map.md. Pick the target company category, region and seniority, then adjust the order below.
+0. Read docs/interview-prep-map.md. Phase 1 = IT services (category C, simpler loops). Seniority (fresher vs lateral) is still to be confirmed.
 1. **Verify the memory explainer** (highest value). Run the research procedure on "chatbot memory architecture":
    - ChatGPT and Claude memory features (official docs/help pages)
    - LangGraph checkpointers and store (short-term vs long-term memory model)
