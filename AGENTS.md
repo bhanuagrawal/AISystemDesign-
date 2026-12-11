@@ -5,6 +5,7 @@
 
 Goal: document how real companies build LLM / agent systems (architecture, databases,
 how agents and tools are exposed, models, evals, guardrails) using ONLY public sources.
+Ultimate purpose: prepare for AI Engineer / AI integration interviews. Tie findings to interview skills.
 
 ## Start here
 Read `docs/next-steps.md` first: it says where the work stands and what to do next.

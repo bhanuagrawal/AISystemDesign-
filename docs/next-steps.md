@@ -2,10 +2,22 @@
 
 Read this first when starting a new session (any AI tool). Then read AGENTS.md.
 
-## Goal
-Learn how real companies build LLM / agent systems end to end (architecture, databases, how agents
-and tools are exposed, memory, evals), from public sources only. Alongside, run small hands-on
-experiments (Colab / GPU) to see the ideas working. Reading and experiments go side by side.
+## Ultimate goal
+**Prepare to clear interviews for AI Engineer / AI integration roles.** Role names are inconsistent
+across companies, so first learn what people in these roles actually build, then what each kind of
+company asks in its interview rounds.
+
+How: learn how real companies build LLM / agent systems end to end (architecture, databases, how
+agents and tools are exposed, memory, evals) from public sources only, and run small hands-on
+experiments (Colab / GPU) to see the ideas working. Every study item should map back to an interview skill.
+
+### Company categories used for interview research
+1. **AI-native companies**: frontier labs and AI-first startups.
+2. **Big tech and large product companies** adding AI to products and platforms.
+3. **Enterprise AI integration and solutions roles**: forward deployed / solutions engineers, cloud AI
+   architects, consulting and IT services, internal AI teams at non-tech enterprises.
+Notes: research/topics/ai-engineer-roles.md, interviews-ai-native.md, interviews-big-tech.md,
+interviews-ai-integration.md.
 
 ## How the owner likes to work
 - Explain simply first: rough big picture, which component talks to which, then detail.
